@@ -1,0 +1,33 @@
+{
+  "name": "qlens-browser-extension",
+  "version": "0.1.0",
+  "description": "Browser extension that adds QualityPilot AI fix triggers to GitHub PR pages",
+  "private": true,
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "eslint content.js background.js popup.js tests/**/*.js && node scripts/validate-manifest.js",
+    "build": "./scripts/build.sh"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jsdom": "^24.0.0",
+    "vitest": "^1.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/i-kosheliev/qlens-browser-extension.git"
+  },
+  "license": "MIT",
+  "author": "IK Lab",
+  "keywords": [
+    "qualitypilot",
+    "qlens",
+    "github",
+    "browser-extension",
+    "chrome",
+    "firefox",
+    "ai",
+    "testing"
+  ]
+}

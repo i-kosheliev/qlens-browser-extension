@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QualityPilot</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      body {
+        margin: 0;
+        padding: 16px;
+        width: 280px;
+        font-size: 13px;
+        line-height: 1.4;
+        background: #ffffff;
+        color: #0f172a;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background: #0d1117; color: #e6edf3; }
+        a { color: #58a6ff; }
+        input { background: #0d1117; color: #e6edf3; border-color: #30363d; }
+      }
+      h1 { margin: 0 0 4px; font-size: 14px; }
+      p.status { margin: 0 0 12px; opacity: 0.85; }
+      label { display: block; margin: 12px 0 4px; font-weight: 600; }
+      input[type="password"], input[type="text"] {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 6px 8px;
+        font-size: 12px;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+      }
+      .row { display: flex; gap: 6px; align-items: center; margin-top: 8px; }
+      button {
+        padding: 6px 10px;
+        font-size: 12px;
+        border: 1px solid #d0d7de;
+        background: #f6f8fa;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover { background: #eaeef2; }
+      .ok { color: #1a7f37; }
+      .err { color: #cf222e; }
+      footer { margin-top: 14px; font-size: 11px; opacity: 0.7; }
+    </style>
+  </head>
+  <body>
+    <h1>QualityPilot</h1>
+    <p class="status">
+      Connected to <a href="https://www.qlens.dev" target="_blank" rel="noopener noreferrer">qlens.dev</a> ·
+      <a href="https://www.qlens.dev/dashboard" target="_blank" rel="noopener noreferrer">Visit dashboard</a>
+    </p>
+
+    <label for="api-key">API key (optional)</label>
+    <input id="api-key" type="password" autocomplete="off" placeholder="qp_xxx — paid plans only" />
+    <div class="row">
+      <button id="save">Save</button>
+      <button id="clear">Clear</button>
+      <span id="msg" aria-live="polite"></span>
+    </div>
+
+    <footer>
+      v0.1.0 · The playground works without an account or API key.
+    </footer>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
